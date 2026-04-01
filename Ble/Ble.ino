@@ -53,7 +53,6 @@ class MyAdvertisedDeviceCallbacks : public BLEAdvertisedDeviceCallbacks {
           beaconUUID.toUpperCase();
           
           int rssi = advertisedDevice.getRSSI();
-          if (rssi < -95) return;  // Drop very weak noise
           
           String mac = advertisedDevice.getAddress().toString();
           mac.toUpperCase();
